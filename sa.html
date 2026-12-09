@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROFILE</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .header{
+        background: white;
+        color: black;
+        font-size: 20px;
+    }
+    nav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+        color: gray;
+        font-weight: bold;
+        font-size: 15px;
+    }
+    nav ul{
+        list-style: none;
+        display: flex;
+        gap: 30px;
+    }
+    nav ul li a{
+        text-decoration: none;
+        color: inherit;
+    }
+    .profile{
+        background:rgb(98, 156, 98);
+        color: white;
+        padding: 2%;
+        text-align: center;
+        height: 500px;
+        width: 100%;
+    }
+     .img{
+       background-image: url(cat.jpg);
+       background-size: cover;
+       height: 250px;
+       width: 20%;
+       border-radius: 50%;
+       display: flex;
+       justify-content: space-between;
+       align-items: center; 
+       margin-left: 40%;
+       margin-top: 4%;
+    }
+    .img + p{
+        margin-top: 3%;
+        font-size: 23px;
+    }
+    .education{
+        background: rgb(62, 79, 112);
+        color: white;
+        height: 400px;
+        width: 100%;
+        text-align: center;
+        padding: 5%;
+    }
+    p{
+        padding: 3%;
+        line-height: 30px;
+        font-weight: bold;
+    }
+    span{
+        font-style: italic;
+        font-size: 20px;
+    }
+    
+</style>
+<body>
+    <div class="main">
+        <div class="header">
+            <nav>
+                <div class="home"><i class="bi bi-house-add-fill" width="70%"></i></div>
+                <ul>
+                    <li><a href="#EDUCATION">E D U C A T I O N</a></li>
+                    <li><a href="#WORK">W O R K</a></li>
+                    <li><a href="#KEYWORDS">K E Y W O R D S</a></li>
+                    <li><a href="#RESUME">R E S U M E</a></li>
+                </ul>
+            </nav>
+        </div>
+            <div class="profile">
+                <h1>PROFILE</h1>
+                <div class="img"></div>
+                <p>I'm a student, an artist, and a web designer</p>
+            </div>
+
+            <div class="education">
+                <h1>EDUCATION</h1>
+                <p>
+                    Saint paul Teechnical,st.paul,MN<br>
+                    Pursuing Assoclate of Applied Science, Computer programming - expected draducation, full 2023.3.6z GPA<br>
+                    122/130 completed credits:<br>
+                <span>
+                    web fundam3ental and HTML, jace programming 1, server side programming, machine architecture, client side<br>
+                    programming 1, web design, J2EE-JSP & servlets, photoshop 1 & 2 <br>
+                </span>
+                    currently:<br>
+                    client side programming 2, database fundamentals, intriduction to algorithms and data structures<br>
+                </p>
+                
+            </div>
+       
+    </div>
+</body>
+</html>

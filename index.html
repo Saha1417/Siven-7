@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMERICA REDUY</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    html{
+        scroll-behavior:smooth;
+    }
+    body{
+        font-family: 'Times New Roman', Times, serif;
+        background:white;
+    }
+    a{
+        text-decoration: none;
+        color: inherit;
+    } 
+    nav{
+        background:orangered;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 3%;
+    }
+    nav ul{
+        list-style: none;
+        display: flex;
+        gap: 30px;
+        
+    }
+    nav ul li  :hover{
+        color: orange;
+    }
+    .one{
+        font-style:oblique;
+        background: yellow;
+        color: black;
+        font-size: 20px;
+    }
+    h1{
+        font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        font-weight: bold;
+    }
+    .main{
+        text-align: center;
+    }
+    .main h2{
+        margin-top: 5%;
+        font-size: 50px;
+        color: black;
+        font-weight: bold;
+    }
+    .main p{
+        font-size: 18px;
+        padding-top:30px;
+        color: gray;
+        line-height: 28px;
+    }
+    .gird{
+        display: flex;
+        grid-template-columns: repeat(2 ,1fr);
+        grid-template-rows: repeat(1,180px);
+        align-items: center;
+        justify-content: center;
+        gap: 0;
+        margin-top: 5%;
+    }
+    .img{
+        background-image: url(img.png);
+        background-repeat: no-repeat;
+        height: 250px;
+        width: 20%;
+        
+    }
+    .side{
+        font-weight: bold;
+        text-align: center;
+        margin-left: 2%;
+    }
+    h6{
+        font-size: 15px;
+        font-weight: bold;
+    }
+    h2{
+        padding: 3px;
+    }
+    .btn{
+        height: 40px;
+        width: 50%;
+        background: orangered;
+        color: white;
+        font-weight: bold;
+        border-radius: 5px;
+    }
+    .btn :hover{
+        color: yellow;
+    }
+    .contact{
+        text-align: center;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .saha{
+        height: 45px;
+        width: 10%;
+        background: orangered;
+        color: white;
+        font-weight: bold;
+        border-radius: 8px;
+        justify-content: space-between;
+        text-align: center;
+        align-items: center;
+    }
+
+</style>
+<body>
+    <div class="page">
+        <div class="header">
+            <nav>
+                <h1>AMERICA<span class="one">REDUY</span></h1>
+                <ul>
+                    <li><a href="#Keep Exploring">Keep Exploring</a></li>
+                    <li><a href="#Teach & Discuss">Teach & Discuss</a></li>
+                    <li><a href="#Get inspired">Get inspired</a></li>
+                    <li><a href="Events">Events</a></li>
+                    <li><a href="#About">About</a></li>
+                </ul>
+            </nav>
+            </div>
+
+
+            <div class="main">
+                <h2>Upcoming Events</h2>
+                <p>See if there's an event near you.or get in touch to book an in-person or<br>
+                   Virtual School visit,book club discussion, maker fest, or more!
+                </p>
+            </div>
+
+            <div class="gird">
+                <div class="img"></div>
+                <div class="side">
+                    <h6>Tue,May 02| Buffalo </h6>
+                    <h2>America Redux Launch<br>Party</h2>
+                    <button class="btn">RSVP</button>
+                </div>
+        </div>
+        <div class="contact">
+            <button class="saha"><a href="sa.html">Page¹</a></button>
+            <button class="saha"><a href="haa.html">Page²</a></button>
+        </div>
+    </div>
+</body>
+</html>
