@@ -8,7 +8,7 @@
 </head>
 <style>
     *{
-        margin: 0;
+        margin: 5px;
         padding: 0;
         max-width: 1600px;
         box-sizing: border-box;
@@ -35,7 +35,61 @@
         color:white;
         background: rgb(12, 12, 124);
     }
-  
+     .gird{
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        /* grid-template-rows: repeat(1,180px); */
+        gap: 20px;
+     }
+     .one{
+        border: 2px solid lightgray;
+        border-radius: 10px;
+        margin-top: 5%;
+        padding: 5%;
+        margin-left: 2%;
+        height: 293px;
+        width: 90%;
+     }
+     .one img{
+        height:140px;
+        width: 110%;
+        border-radius: 5px;
+        justify-content: space-between;
+        align-items:center;
+        margin-left:-5%;
+        margin-top:-5%;
+     }
+     .nots{
+        margin-left: -2%;
+     }
+     .nots h1{
+        padding: 2px;
+        font-size: 25px;
+        margin-left: -0.5%;
+     }
+     .nots p{
+        color: gray;
+        font-size: 15px;
+     }
+     .poin{
+        margin-left: -4.5%;
+        margin-top: 3.5%;
+     }
+     .yello{
+        color: yellow;
+
+     }
+     span{
+        font-weight: bold;
+        color: black;
+     }
+    .white{
+        background: lightgray;
+        border-radius:5px;
+        text-align: center;
+      
+     }
+     
 </style>
 <body>
     
@@ -55,22 +109,21 @@
         </div>
 
 
-         <div class="gird">
-            <div class="img">
-                <img src="python.png" alt="pic">
-            </div>
-
+        <div class="gird">
+          <div class="one">
+             <div class="img"><img src="python.png" alt="pic"></div>
             <div class="nots">
                 <h1>Python</h1>
                 <p>Perspiciatis nihil porro temporibus itaque ullam dolore dolorum.</p>
             </div>
             <div class="poin">
-                <span><i class="bi bi-star-fill"></i></span>
+                <span class="yello"><i class="bi bi-star-fill"></i></span>
                 <span>4.2</span>
                 <span>|</span>
-                <span>7830 std</span>
+                <span class="white">7830 std</span>
             </div>
-
+          </div>
+          <div class="one">
             <div class="img">
                 <img src="excel.png" alt="pic">
             </div>
@@ -80,12 +133,13 @@
                 <p>Perspiciatis nihil porro temporibus itaque ullam dolore dolorum.</p>
             </div>
             <div class="poin">
-                <span><i class="bi bi-star-fill"></i></span>
+                <span class="yello"><i class="bi bi-star-fill"></i></span>
                 <span>4.2</span>
                 <span>|</span>
-                <span>7830 std</span>
+                <span class="white">7830 std</span>
             </div> 
-
+          </div>
+          <div class="one">
             <div class="img">
                 <img src="drawing.png" alt="pic">
             </div>
@@ -95,12 +149,13 @@
                 <p>Perspiciatis nihil porro temporibus itaque ullam dolore dolorum.</p>
             </div>
             <div class="poin">
-                <span><i class="bi bi-star-fill"></i></span>
+                <span class="yello"><i class="bi bi-star-fill"></i></span>
                 <span>4.2</span>
                 <span>|</span>
-                <span>7830 std</span>
+                <span class="white">7830 std</span>
             </div>
-
+          </div>
+          <div class="one">
             <div class="img">
                 <img src="data.png" alt="pic">
             </div>
@@ -110,27 +165,26 @@
                 <p>Perspiciatis nihil porro temporibus itaque ullam dolore dolorum.</p>
             </div>
             <div class="poin">
-                <span><i class="bi bi-star-fill"></i></span>
+                <span class="yello"><i class="bi bi-star-fill"></i></span>
                 <span>4.2</span>
                 <span>|</span>
-                <span>7830 std</span>
+                <span class="white">7830 std</span>
             </div>
-
-            <div class="img">
-                <img src="python.png" alt="pic">
-            </div>
-
+          </div>
+          <div class="one">
+             <div class="img"><img src="python.png" alt="pic"></div>
             <div class="nots">
                 <h1>Python</h1>
                 <p>Perspiciatis nihil porro temporibus itaque ullam dolore dolorum.</p>
             </div>
             <div class="poin">
-                <span><i class="bi bi-star-fill"></i></span>
+                <span class="yello"><i class="bi bi-star-fill"></i></span>
                 <span>4.2</span>
                 <span>|</span>
-                <span>7830 std</span>
+                <span class="white">7830 std</span>
             </div>
-
+          </div>
+          <div class="one">
             <div class="img">
                 <img src="excel.png" alt="pic">
             </div>
@@ -140,12 +194,13 @@
                 <p>Perspiciatis nihil porro temporibus itaque ullam dolore dolorum.</p>
             </div>
             <div class="poin">
-                <span><i class="bi bi-star-fill"></i></span>
+                <span class="yello"><i class="bi bi-star-fill"></i></span>
                 <span>4.2</span>
                 <span>|</span>
-                <span>7830 std</span>
-            </div>
-
+                <span class="white">7830 std</span>
+            </div> 
+          </div>
+          <div class="one">
             <div class="img">
                 <img src="drawing.png" alt="pic">
             </div>
@@ -155,12 +210,13 @@
                 <p>Perspiciatis nihil porro temporibus itaque ullam dolore dolorum.</p>
             </div>
             <div class="poin">
-                <span><i class="bi bi-star-fill"></i></span>
+                <span class="yello"><i class="bi bi-star-fill"></i></span>
                 <span>4.2</span>
                 <span>|</span>
-                <span>7830 std</span>
+                <span class="white">7830 std</span>
             </div>
-
+          </div>
+          <div class="one">
             <div class="img">
                 <img src="data.png" alt="pic">
             </div>
@@ -170,14 +226,15 @@
                 <p>Perspiciatis nihil porro temporibus itaque ullam dolore dolorum.</p>
             </div>
             <div class="poin">
-                <span><i class="bi bi-star-fill"></i></span>
+                <span class="yello"><i class="bi bi-star-fill"></i></span>
                 <span>4.2</span>
                 <span>|</span>
-                <span>7830 std</span>
+                <span class="white">7830 std</span>
             </div>
-
-            
-         </div>
-      </div>
+          </div>
+           
+          </div>
+        
+         
 </body>
 </html>
